@@ -223,7 +223,7 @@ This runs:
 - Cucumber scenarios via JUnit runner
 
 Final desired structure:
-
+```
 src/test/java
 ├── api
 │   ├── customers
@@ -237,5 +237,5 @@ src/test/java
     └── steps
         └── CustomerSteps.java
 
-
+```
 ## END OF FILE
