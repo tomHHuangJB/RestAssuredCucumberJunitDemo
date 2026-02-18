@@ -13,7 +13,7 @@ This repository demonstrates a clean, interview-ready API test automation setup 
 ---
 
 ## Project Structure
-
+```text
 apiTest2/
 ├── docker/
 │   ├── db.json
@@ -23,13 +23,13 @@ apiTest2/
 │   └── src/test
 │
 └── README.md
-
+```
 ---
 
 ## Backend (Docker)
 
 Start the API backend:
-
+```
 docker rm -f api-backend 2>/dev/null || true
 docker run -d \
 --name api-backend \
@@ -39,9 +39,9 @@ docker run -d \
 clue/json-server \
 --watch /data/db.json \
 --middlewares /middleware.js
-
+```
 or If you want the validation middleware from db/middleware.js, use this variant:
-
+```
 docker rm -f api-backend 2>/dev/null || true
 docker run -d \
 --name api-backend \
@@ -51,7 +51,7 @@ docker run -d \
 clue/json-server \
 --watch /data/db.json \
 --middlewares /middleware.js
-
+```
 check log for docker issue:
 docker logs api-backend
 
@@ -74,7 +74,6 @@ cd api-tests-junit
 - Build artifacts and documentation are intentionally excluded from version control
 - The same backend is reused for both JUnit and Cucumber tests
 - Designed to run locally and in CI without modification
-```
 
 ---
 
